@@ -1,0 +1,30 @@
+{
+  "schools": [
+    {
+      "id": 1,
+      "name": "Escola Estadual Monte Azul",
+      "address": "Rua das Flores, 123"
+    },
+    {
+      "id": 2,
+      "name": "Colégio São Gabriel",
+      "address": "Av. Brasil, 500"
+    }
+  ],
+  "classes": [
+    {
+      "id": 1,
+      "name": "1º Ano A",
+      "shift": "Manhã",
+      "year": 2025,
+      "schoolId": 1
+    },
+    {
+      "id": 2,
+      "name": "2º Ano B",
+      "shift": "Tarde",
+      "year": 2025,
+      "schoolId": 2
+    }
+  ]
+}
