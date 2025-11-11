@@ -68,7 +68,7 @@ function RootLayoutNav() {
             name="school/new"
             options={{
               title: "Nova escola",
-              // headerBackButtonDisplayMode: "minimal",
+              headerBackButtonDisplayMode: "minimal",
             }}
           />
         </Stack>

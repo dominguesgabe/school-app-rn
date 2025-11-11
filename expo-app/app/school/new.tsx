@@ -1,6 +1,6 @@
 import { api } from "@/api";
 import { Box } from "@/components/ui/box";
-import { Button } from "@/components/ui/button";
+import { Button, ButtonText } from "@/components/ui/button";
 import {
   FormControl,
   FormControlError,
@@ -9,7 +9,7 @@ import {
 import { Input, InputField } from "@/components/ui/input";
 import { Text } from "@/components/ui/text";
 import { useMutation } from "@tanstack/react-query";
-import { Stack, useRouter } from "expo-router";
+import { Stack, useLocalSearchParams, useRouter } from "expo-router";
 import { FormEvent, useState } from "react";
 import { View } from "react-native";
 
@@ -18,7 +18,10 @@ interface CreateSchoolProps {
   address: string;
 }
 
-export default function New() {
+export default function SchoolForm() {
+  const { id } = useLocalSearchParams();
+  const isEditMode = !!id;
+
   const router = useRouter();
   const [formData, setFormData] = useState<CreateSchoolProps>({
     name: "",
@@ -30,7 +33,7 @@ export default function New() {
     return response.data;
   }
 
-  const { mutate: onSubmit } = useMutation({
+  const { mutate: onSubmit, isPending } = useMutation({
     mutationFn,
     onSuccess: () => {
       router.navigate("/(tabs)");
@@ -47,14 +50,12 @@ export default function New() {
   }
   return (
     <>
-      {/* <View className="flex-1 items-center justify-center p-5"> */}
-
       <Box className="p-2">
-        <Text className="text-lg font-bold">
-          Adicione uma nova escola ao sistema
+        <Text className="text-lg font-bold text-black dark:text-white">
+          {isEditMode ? "Editar escola" : "Adicionar escola"}
         </Text>
 
-        <form>
+        <View>
           <FormControl>
             <Input className="my-2" size="md">
               <InputField
@@ -93,10 +94,11 @@ export default function New() {
               </FormControlErrorText>
             </FormControlError>
           </FormControl>
-          <Button onPress={() => handleSubmit()}>Confirmar</Button>
-        </form>
+          <Button onPress={() => handleSubmit()} disabled={isPending}>
+            <ButtonText>Confirmar</ButtonText>
+          </Button>
+        </View>
       </Box>
-      {/* </View> */}
     </>
   );
 }

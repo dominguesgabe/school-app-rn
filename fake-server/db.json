@@ -3,7 +3,7 @@
     {
       "id": 1,
       "name": "Escola Estadual Monte Azul",
-      "address": "Rua das Flores, 123"
+      "address": "Rua das Flores, 1232"
     },
     {
       "id": 2,
@@ -21,11 +21,6 @@
       "address": "Rua das Palmeiras, 77"
     },
     {
-      "id": 7,
-      "name": "Escola Estadual Horizonte",
-      "address": "Av. Independência, 890"
-    },
-    {
       "id": 8,
       "name": "Instituto Educacional Aurora",
       "address": "Rua da Liberdade, 321"
@@ -39,11 +34,6 @@
       "id": 10,
       "name": "Escola Municipal Primavera",
       "address": "Rua do Sol, 22"
-    },
-    {
-      "id": 11,
-      "name": "Escola Estadual São José",
-      "address": "Av. das Américas, 405"
     },
     {
       "id": 12,
@@ -84,6 +74,12 @@
       "id": 20,
       "name": "Colégio Dom Bosco",
       "address": "Rua Pará, 880"
+    },
+    {
+      "id": 22,
+      "name": "teste teste",
+      "address": "endereço pão",
+      "classCount": 0
     }
   ],
   "classes": [

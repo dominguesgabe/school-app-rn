@@ -5,11 +5,13 @@ import { useMutation, useQuery } from "@tanstack/react-query";
 export function useSchool(): {
   data: School[] | undefined;
   isLoading: boolean;
+  isSuccess: boolean;
 };
 
 export function useSchool(id: string | number): {
   data: School | undefined;
   isLoading: boolean;
+  isSuccess: boolean;
 };
 
 export function useSchool(id?: string | number) {
@@ -25,7 +27,7 @@ export function useSchool(id?: string | number) {
     return data;
   }
 
-  const { data, isLoading } = useQuery<School | School[]>({
+  const { data, isLoading, isSuccess } = useQuery<School | School[]>({
     queryKey: id ? ["school", id] : ["schools"],
     queryFn: () => (id ? getSchool(id) : getSchools()),
   });
@@ -33,5 +35,6 @@ export function useSchool(id?: string | number) {
   return {
     data: data as School[] | School | undefined,
     isLoading,
+    isSuccess,
   };
 }
