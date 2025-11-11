@@ -3,7 +3,7 @@ export interface School {
   name: string;
   address: string;
   classCount: number;
-  classes: Class[];
+  classes?: Class[];
 }
 
 export interface Class {

@@ -70,6 +70,13 @@ app.get("/api/schools/:id", async (req, res) => {
   });
 });
 
+app.delete("/api/schools/:id", async (req, res) => {
+  const id = Number(req.params.id);
+  db.data.schools = db.data.schools.filter((c) => c.id !== id);
+  await db.write();
+  res.status(204).end();
+});
+
 app.get("/api/classes", async (req, res) => {
   const { schoolId, q } = req.query;
   let classes = db.data.classes;

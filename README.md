@@ -38,7 +38,8 @@ npm run (web, android or ios)
 
 - Axios (Standadize API access)
 - Tanstack Query (Cache, API state management)
-- Gluestack UI
 - MirageJS (Fake Backend)
+- Gluestack UI
+- Lucide (Icons)
 
 ## Environment
