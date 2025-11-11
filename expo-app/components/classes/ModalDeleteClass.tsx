@@ -36,7 +36,7 @@ export function ModalDeleteClass({
     {
       mutationFn: mutateDeleteClass,
       onSuccess: () => {
-        queryClient.invalidateQueries({ queryKey: ["class"] });
+        queryClient.invalidateQueries({ queryKey: ["classes"] });
         setModalOpen(false);
       },
     }

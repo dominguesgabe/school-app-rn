@@ -20,7 +20,9 @@ export function TableNative({ classes }: TableProps) {
             <Link href={`/class/${id}`} asChild>
               <TableData>{name}</TableData>
             </Link>
-            <TableData className="text-center">{school.name}</TableData>
+            <TableData className="text-center">
+              {school ? school.name : "-"}
+            </TableData>
             <TableData className="ml-auto">
               <ModalDeleteClass classId={id} className={name} />
             </TableData>
