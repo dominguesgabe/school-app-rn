@@ -63,7 +63,7 @@ export default function SchoolForm() {
   }
 
   return isLoading ? (
-    <SkeletonText _lines={3} />
+    <SkeletonText _lines={4} className="h-16 w-full p-2" />
   ) : (
     <>
       <Box className="p-2">

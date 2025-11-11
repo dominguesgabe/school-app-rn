@@ -149,17 +149,15 @@ app.get("/api/classes/:id", async (req, res) => {
 });
 
 app.post("/api/classes", async (req, res) => {
-  const { name, shift, year, schoolId } = req.body;
-  if (!name || !shift || !year || !schoolId)
+  const { name, schoolId } = req.body;
+  if (!name || !schoolId)
     return res
       .status(400)
-      .json({ error: "Campos obrigatórios: name, shift, year, schoolId" });
+      .json({ error: "Campos obrigatórios: name, schoolId" });
 
   const newClass = {
     id: nextId("classes"),
     name,
-    shift,
-    year,
     schoolId: Number(schoolId),
   };
 

@@ -71,6 +71,13 @@ function RootLayoutNav() {
               headerBackButtonDisplayMode: "minimal",
             }}
           />
+          <Stack.Screen
+            name="class/new"
+            options={{
+              title: "Nova turma",
+              headerBackButtonDisplayMode: "minimal",
+            }}
+          />
         </Stack>
       </QueryClientProvider>
     </GluestackUIProvider>
