@@ -3,12 +3,83 @@
     {
       "id": 1,
       "name": "Escola Estadual Monte Azul",
-      "address": "Rua das Flores, 123"
+      "address": "Rua das Flores, 1232"
     },
     {
       "id": 2,
       "name": "Colégio São Gabriel",
       "address": "Av. Brasil, 500"
+    },
+    {
+      "id": 5,
+      "name": "Escola Municipal Dom Pedro II",
+      "address": "Rua XV de Novembro, 42"
+    },
+    {
+      "id": 6,
+      "name": "Colégio Santa Clara",
+      "address": "Rua das Palmeiras, 77"
+    },
+    {
+      "id": 8,
+      "name": "Instituto Educacional Aurora",
+      "address": "Rua da Liberdade, 321"
+    },
+    {
+      "id": 9,
+      "name": "Colégio Novo Mundo",
+      "address": "Av. Central, 1001"
+    },
+    {
+      "id": 10,
+      "name": "Escola Municipal Primavera",
+      "address": "Rua do Sol, 22"
+    },
+    {
+      "id": 12,
+      "name": "Colégio Santa Helena",
+      "address": "Rua Projetada, 333"
+    },
+    {
+      "id": 13,
+      "name": "Escola Municipal Esperança",
+      "address": "Rua dos Jacarandás, 98"
+    },
+    {
+      "id": 14,
+      "name": "Colégio Vitória",
+      "address": "Av. da Paz, 810"
+    },
+    {
+      "id": 15,
+      "name": "Escola Estadual Cruzeiro do Sul",
+      "address": "Rua Acre, 765"
+    },
+    {
+      "id": 16,
+      "name": "Colégio Nossa Senhora Aparecida",
+      "address": "Rua Bahia, 1212"
+    },
+    {
+      "id": 17,
+      "name": "Escola Municipal Bela Vista",
+      "address": "Av. das Hortênsias, 66"
+    },
+    {
+      "id": 18,
+      "name": "Instituto São Bento",
+      "address": "Rua Ceará, 450"
+    },
+    {
+      "id": 20,
+      "name": "Colégio Dom Bosco",
+      "address": "Rua Pará, 880"
+    },
+    {
+      "id": 22,
+      "name": "teste teste",
+      "address": "endereço pão",
+      "classCount": 0
     }
   ],
   "classes": [
@@ -25,6 +96,132 @@
       "shift": "Tarde",
       "year": 2025,
       "schoolId": 2
+    },
+    {
+      "id": 3,
+      "name": "2º Ano C",
+      "shift": "Noite",
+      "year": 2025,
+      "schoolId": 3
+    },
+    {
+      "id": 4,
+      "name": "3º Ano A",
+      "shift": "Manhã",
+      "year": 2025,
+      "schoolId": 4
+    },
+    {
+      "id": 5,
+      "name": "3º Ano B",
+      "shift": "Tarde",
+      "year": 2025,
+      "schoolId": 5
+    },
+    {
+      "id": 6,
+      "name": "1º Ano B",
+      "shift": "Manhã",
+      "year": 2025,
+      "schoolId": 6
+    },
+    {
+      "id": 7,
+      "name": "2º Ano A",
+      "shift": "Noite",
+      "year": 2025,
+      "schoolId": 7
+    },
+    {
+      "id": 8,
+      "name": "3º Ano C",
+      "shift": "Manhã",
+      "year": 2025,
+      "schoolId": 8
+    },
+    {
+      "id": 9,
+      "name": "4º Ano A",
+      "shift": "Tarde",
+      "year": 2025,
+      "schoolId": 9
+    },
+    {
+      "id": 10,
+      "name": "5º Ano A",
+      "shift": "Manhã",
+      "year": 2025,
+      "schoolId": 10
+    },
+    {
+      "id": 11,
+      "name": "1º Ano C",
+      "shift": "Tarde",
+      "year": 2025,
+      "schoolId": 11
+    },
+    {
+      "id": 12,
+      "name": "2º Ano D",
+      "shift": "Noite",
+      "year": 2025,
+      "schoolId": 12
+    },
+    {
+      "id": 13,
+      "name": "3º Ano D",
+      "shift": "Manhã",
+      "year": 2025,
+      "schoolId": 13
+    },
+    {
+      "id": 14,
+      "name": "4º Ano B",
+      "shift": "Tarde",
+      "year": 2025,
+      "schoolId": 14
+    },
+    {
+      "id": 15,
+      "name": "5º Ano B",
+      "shift": "Manhã",
+      "year": 2025,
+      "schoolId": 15
+    },
+    {
+      "id": 16,
+      "name": "6º Ano A",
+      "shift": "Manhã",
+      "year": 2025,
+      "schoolId": 16
+    },
+    {
+      "id": 17,
+      "name": "6º Ano B",
+      "shift": "Tarde",
+      "year": 2025,
+      "schoolId": 17
+    },
+    {
+      "id": 18,
+      "name": "7º Ano A",
+      "shift": "Manhã",
+      "year": 2025,
+      "schoolId": 18
+    },
+    {
+      "id": 19,
+      "name": "8º Ano A",
+      "shift": "Tarde",
+      "year": 2025,
+      "schoolId": 19
+    },
+    {
+      "id": 20,
+      "name": "9º Ano A",
+      "shift": "Noite",
+      "year": 2025,
+      "schoolId": 20
     }
   ]
 }

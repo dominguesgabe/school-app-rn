@@ -54,6 +54,28 @@ app.get("/api/schools", async (req, res) => {
   res.json(schoolsWithClasses);
 });
 
+app.post("/api/schools", async (req, res) => {
+  const { name, address } = req.body;
+  if (!name || !address)
+    return res
+      .status(400)
+      .json({ error: "Campos obrigatórios: name, address" });
+
+  const newSchool = {
+    id: nextId("schools"),
+    name,
+    address,
+    classCount: 0,
+  };
+
+  db.data.schools.push(newSchool);
+  await db.write();
+
+  res.status(201).json({
+    newSchool,
+  });
+});
+
 app.get("/api/schools/:id", async (req, res) => {
   const id = Number(req.params.id);
   const school = db.data.schools.find((s) => s.id === id);
@@ -68,6 +90,27 @@ app.get("/api/schools/:id", async (req, res) => {
     classCount: classes.length,
     classes,
   });
+});
+
+app.patch("/api/schools/:id", async (req, res) => {
+  const id = Number(req.params.id);
+  const school = db.data.schools.find((s) => s.id === id);
+
+  if (!school) {
+    return res.status(404).json({ error: "Escola não encontrada" });
+  }
+
+  Object.assign(school, req.body);
+  await db.write();
+
+  res.json(school);
+});
+
+app.delete("/api/schools/:id", async (req, res) => {
+  const id = Number(req.params.id);
+  db.data.schools = db.data.schools.filter((c) => c.id !== id);
+  await db.write();
+  res.status(204).end();
 });
 
 app.get("/api/classes", async (req, res) => {

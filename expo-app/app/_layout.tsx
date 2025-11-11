@@ -1,9 +1,4 @@
 import FontAwesome from "@expo/vector-icons/FontAwesome";
-import {
-  DarkTheme,
-  DefaultTheme,
-  ThemeProvider,
-} from "@react-navigation/native";
 import { useFonts } from "expo-font";
 import { Stack } from "expo-router";
 import * as SplashScreen from "expo-splash-screen";
@@ -58,15 +53,26 @@ function RootLayoutNav() {
   const queryClient = new QueryClient();
 
   return (
-    <GluestackUIProvider mode="dark">
-      <ThemeProvider value={colorScheme === "dark" ? DarkTheme : DefaultTheme}>
-        <QueryClientProvider client={queryClient}>
-          <Stack>
-            <Stack.Screen name="(tabs)" options={{ headerShown: false }} />
-            <Stack.Screen name="modal" options={{ presentation: "modal" }} />
-          </Stack>
-        </QueryClientProvider>
-      </ThemeProvider>
+    <GluestackUIProvider mode={colorScheme ?? "system"}>
+      <QueryClientProvider client={queryClient}>
+        <Stack>
+          <Stack.Screen name="(tabs)" options={{ headerShown: false }} />
+          <Stack.Screen
+            name="school/[id]"
+            options={{
+              title: "Detalhes da escola",
+              headerBackButtonDisplayMode: "minimal",
+            }}
+          />
+          <Stack.Screen
+            name="school/new"
+            options={{
+              title: "Nova escola",
+              headerBackButtonDisplayMode: "minimal",
+            }}
+          />
+        </Stack>
+      </QueryClientProvider>
     </GluestackUIProvider>
   );
 }
