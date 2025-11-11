@@ -19,9 +19,6 @@ interface CreateSchoolProps {
 }
 
 export default function SchoolForm() {
-  const { id } = useLocalSearchParams();
-  const isEditMode = !!id;
-
   const router = useRouter();
   const [formData, setFormData] = useState<CreateSchoolProps>({
     name: "",
@@ -52,7 +49,7 @@ export default function SchoolForm() {
     <>
       <Box className="p-2">
         <Text className="text-lg font-bold text-black dark:text-white">
-          {isEditMode ? "Editar escola" : "Adicionar escola"}
+          Adicionar escola
         </Text>
 
         <View>

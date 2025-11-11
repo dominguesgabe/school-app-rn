@@ -9,6 +9,5 @@ export interface School {
 export interface Class {
   id: number;
   name: string;
-  shift: string;
-  year: number;
+  school?: School;
 }

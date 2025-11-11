@@ -84,13 +84,6 @@
   ],
   "classes": [
     {
-      "id": 1,
-      "name": "1º Ano A",
-      "shift": "Manhã",
-      "year": 2025,
-      "schoolId": 1
-    },
-    {
       "id": 2,
       "name": "2º Ano B",
       "shift": "Tarde",
@@ -117,13 +110,6 @@
       "shift": "Tarde",
       "year": 2025,
       "schoolId": 5
-    },
-    {
-      "id": 6,
-      "name": "1º Ano B",
-      "shift": "Manhã",
-      "year": 2025,
-      "schoolId": 6
     },
     {
       "id": 7,
@@ -175,13 +161,6 @@
       "schoolId": 13
     },
     {
-      "id": 14,
-      "name": "4º Ano B",
-      "shift": "Tarde",
-      "year": 2025,
-      "schoolId": 14
-    },
-    {
       "id": 15,
       "name": "5º Ano B",
       "shift": "Manhã",
@@ -221,6 +200,21 @@
       "name": "9º Ano A",
       "shift": "Noite",
       "year": 2025,
+      "schoolId": 20
+    },
+    {
+      "id": 21,
+      "name": "sdfgthdr",
+      "schoolId": 6
+    },
+    {
+      "id": 22,
+      "name": "gabr",
+      "schoolId": 22
+    },
+    {
+      "id": 23,
+      "name": "asdasd",
       "schoolId": 20
     }
   ]
